@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "my-appstage",
+    "stage": "my-appstage"
+  },
+  "targets": {},
+  "etags": {},
+  "dataconnectEmulatorConfig": {}
+}
